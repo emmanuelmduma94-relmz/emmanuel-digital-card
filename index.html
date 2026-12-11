@@ -4,130 +4,69 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#012B4B">
-  <meta name="description" content="Professional profile and contact details for Mr Emmanuel S. Mduma, MERLA Professional, Consultant and Project Planning & Management professional.">
-  <title>Emmanuel S. Mduma | Digital Business Card</title>
+  <meta name="description" content="Portfolio of Emmanuel S. Mduma, MERLA professional, consultant and project planning and management professional.">
+  <title>Emmanuel S. Mduma | Professional Portfolio</title>
   <style>
-    :root {
-      --navy:#012B4B; --gold:#BF965F; --pale:#F3E9DD;
-      --white:#FFFFFF; --grey:#64748B;
-    }
-    * { box-sizing:border-box; }
-    body {
-      margin:0; background:var(--pale); color:var(--navy);
-      font-family:Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
-      line-height:1.55;
-    }
-    a { color:inherit; }
-    .page { width:min(100% - 32px, 680px); margin:34px auto; }
-    .card {
-      overflow:hidden; border-radius:24px; background:var(--white);
-      box-shadow:0 18px 55px rgba(1,43,75,.13);
-    }
-    .hero {
-      padding:42px 34px 34px; text-align:center; color:var(--white);
-      background:linear-gradient(145deg, #012B4B, #073c60);
-      position:relative;
-    }
-    .portrait {
-      width:112px; height:112px; border:3px solid var(--gold); border-radius:50%;
-      margin:0 auto 20px; display:block; object-fit:cover; object-position:center 24%;
-      box-shadow:0 0 0 5px rgba(191,150,95,.13);
-    }
-    .eyebrow { color:var(--gold); text-transform:uppercase; letter-spacing:2.4px; font-size:11px; font-weight:700; }
-    h1 { margin:10px 0 8px; font-family:Georgia,serif; font-weight:500; font-size:clamp(29px,7vw,42px); line-height:1.12; }
-    .role { color:var(--pale); font-size:15px; margin:0; }
-    .organisation { color:var(--gold); font-size:14px; margin:12px 0 0; font-weight:650; letter-spacing:.3px; }
-    .intro { color:#e8edf1; max-width:470px; margin:20px auto 0; font-size:14px; }
-    .content { padding:28px; }
-    .primary {
-      display:flex; align-items:center; justify-content:center; gap:10px;
-      width:100%; padding:16px 20px; border-radius:12px; text-decoration:none;
-      color:var(--navy); background:var(--gold); font-weight:800; letter-spacing:.4px;
-      transition:transform .15s ease, filter .15s ease;
-    }
-    .primary:hover,.action:hover { transform:translateY(-2px); filter:brightness(.98); }
-    .section-title { margin:28px 0 13px; font-size:12px; letter-spacing:1.8px; text-transform:uppercase; color:var(--grey); font-weight:800; }
-    .actions { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:10px; }
-    .action {
-      min-height:54px; display:flex; align-items:center; gap:11px; padding:13px 14px;
-      border:1px solid #e6eaf0; border-radius:12px; text-decoration:none; background:#fff;
-      font-size:14px; font-weight:650; transition:transform .15s ease;
-    }
-    .symbol { width:27px; height:27px; border-radius:8px; display:grid; place-items:center; color:var(--navy); background:var(--pale); font-size:14px; flex:none; }
-    .service-list { display:grid; gap:9px; }
-    .service { padding:12px 14px; background:#faf8f5; border-left:3px solid var(--gold); border-radius:0 9px 9px 0; font-size:14px; }
-    .note { color:var(--grey); font-size:12px; margin:10px 0 0; }
-    .qr-area { margin-top:28px; padding:20px; border:1px solid #e8e1d8; border-radius:15px; text-align:center; }
-    .qr-area img { width:164px; height:164px; display:block; margin:12px auto; background:white; }
-    .qr-area p { color:var(--grey); font-size:12px; margin:4px 0; }
-    footer { text-align:center; color:var(--grey); font-size:11px; padding:18px 10px 22px; letter-spacing:1px; }
-    .small-link { color:var(--grey); font-size:12px; }
-    @media (max-width:440px) {
-      .page { width:min(100% - 20px, 680px); margin:12px auto; }
-      .hero { padding:34px 20px 28px; }
-      .content { padding:21px; }
-      .actions { grid-template-columns:1fr; }
-    }
+    :root{--navy:#012B4B;--navy2:#073c60;--gold:#BF965F;--pale:#F3E9DD;--paper:#fff;--ink:#163047;--muted:#64748B;--line:#e7eaf0;--wash:#f7f8fa}
+    *{box-sizing:border-box;scroll-behavior:smooth}
+    body{margin:0;background:var(--wash);color:var(--ink);font:16px/1.65 Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif}
+    a{color:inherit}.wrap{width:min(100% - 32px,1040px);margin:auto}
+    .topbar{position:sticky;top:0;z-index:10;background:rgba(255,255,255,.96);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+    .nav{min-height:70px;display:flex;align-items:center;justify-content:space-between;gap:20px}.brand{font-weight:850;color:var(--navy);text-decoration:none;letter-spacing:.2px}.brand span{color:var(--gold)}
+    .links{display:flex;gap:20px;align-items:center}.links a{text-decoration:none;color:#40566b;font-size:13px;font-weight:650}.links a:hover,.links a:focus{color:var(--navy)}
+    .menu-btn{display:none;border:1px solid var(--line);border-radius:9px;background:white;color:var(--navy);padding:8px 12px;font:inherit}
+    .hero{background:linear-gradient(135deg,var(--navy),var(--navy2));color:white;padding:76px 0 70px;position:relative;overflow:hidden}.hero:after{content:"";position:absolute;width:380px;height:380px;border:1px solid rgba(255,255,255,.12);border-radius:50%;right:-100px;top:-210px;box-shadow:0 0 0 45px rgba(255,255,255,.025),0 0 0 90px rgba(255,255,255,.02)}
+    .hero-grid{display:grid;grid-template-columns:1fr 250px;gap:38px;align-items:center;position:relative;z-index:1}.eyebrow{color:#e0b982;text-transform:uppercase;letter-spacing:2px;font-size:12px;font-weight:800}.hero h1{font:500 clamp(38px,7vw,64px)/1.08 Georgia,serif;margin:15px 0 12px}.role{margin:0;color:#e8edf1;font-size:17px}.org{color:#e0b982;font-weight:750;letter-spacing:.6px;margin:13px 0}.intro{max-width:650px;color:#e5edf3;margin:22px 0 27px}.buttons{display:flex;flex-wrap:wrap;gap:12px}.btn{display:inline-flex;justify-content:center;align-items:center;padding:11px 17px;border-radius:9px;text-decoration:none;font-size:14px;font-weight:800;border:1px solid rgba(255,255,255,.45)}.btn.gold{background:var(--gold);color:#132d40;border-color:var(--gold)}.btn.ghost{color:white}.portrait{width:220px;height:220px;border:3px solid var(--gold);border-radius:50%;object-fit:cover;object-position:center 24%;background:rgba(255,255,255,.08);box-shadow:0 0 0 10px rgba(191,150,95,.12)}
+    section{scroll-margin-top:82px}.section{padding:68px 0}.section.alt{background:white}.section-head{margin-bottom:28px}.kicker{color:#9a7040;text-transform:uppercase;letter-spacing:1.8px;font-size:11px;font-weight:850}.section h2{font:500 clamp(28px,4vw,39px)/1.2 Georgia,serif;color:var(--navy);margin:7px 0 8px}.lead{color:var(--muted);max-width:720px;margin:0}.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}.card{background:white;border:1px solid var(--line);border-radius:14px;padding:22px;box-shadow:0 8px 25px rgba(1,43,75,.04)}.alt .card{background:#fff}.card h3{color:var(--navy);font-size:17px;margin:0 0 7px}.card p{color:var(--muted);margin:0}.icon{width:38px;height:38px;display:grid;place-items:center;border-radius:11px;background:var(--pale);color:var(--navy);font-weight:850;margin-bottom:14px}.tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}.tag{border-radius:999px;background:#f4f6f8;color:#42576a;padding:5px 10px;font-size:12px;font-weight:700}
+    .about-grid{display:grid;grid-template-columns:1.3fr .7fr;gap:22px}.quote{background:var(--navy);color:white;border-radius:14px;padding:25px}.quote p{margin:0;font:italic 20px/1.5 Georgia,serif}.quote small{display:block;margin-top:14px;color:#e0b982}
+    .project{min-height:190px;display:flex;flex-direction:column;justify-content:space-between;background:linear-gradient(145deg,#fff,#faf8f5)}.project .label{color:#9a7040;font-size:11px;font-weight:850;letter-spacing:1.3px;text-transform:uppercase}.project .edit-note{font-size:12px;color:#8a95a2;margin-top:12px}
+    .timeline{border-left:2px solid #e4d4c0;margin-left:8px;padding-left:22px;display:grid;gap:18px}.timeline-item{position:relative}.timeline-item:before{content:"";position:absolute;left:-29px;top:7px;width:11px;height:11px;border-radius:50%;background:var(--gold);border:3px solid white;box-shadow:0 0 0 1px #e4d4c0}.timeline-item h3{margin:0;color:var(--navy);font-size:16px}.timeline-item p{margin:4px 0 0;color:var(--muted)}
+    .contact-box{background:var(--navy);border-radius:18px;padding:30px;color:white;display:flex;justify-content:space-between;align-items:center;gap:24px}.contact-box h2{color:white;margin:0 0 6px}.contact-box p{color:#dbe5ec;margin:0}.contact-links{display:flex;flex-wrap:wrap;gap:10px}.contact-links a{border:1px solid rgba(255,255,255,.35);border-radius:9px;padding:9px 13px;text-decoration:none;font-size:13px;font-weight:700}.contact-links a:hover{background:rgba(255,255,255,.1)}
+    footer{padding:24px 0;text-align:center;color:var(--muted);font-size:12px}footer strong{color:var(--navy)}
+    @media(max-width:760px){.links{display:none;position:absolute;left:16px;right:16px;top:62px;background:white;padding:15px;border:1px solid var(--line);border-radius:12px;box-shadow:0 12px 25px #012b4b18;flex-direction:column;align-items:stretch;gap:0}.links.open{display:flex}.links a{padding:10px}.menu-btn{display:block}.hero{padding:52px 0}.hero-grid{grid-template-columns:1fr;gap:30px}.portrait{grid-row:1;width:150px;height:150px}.grid,.about-grid{grid-template-columns:1fr}.section{padding:52px 0}.contact-box{align-items:flex-start;flex-direction:column}}
+    @media(prefers-reduced-motion:reduce){*{scroll-behavior:auto;transition:none!important}}
   </style>
 </head>
 <body>
-  <main class="page">
-    <article class="card">
-      <header class="hero">
-        <div class="eyebrow">Personal professional profile</div>
-        <img class="portrait" src="profile-photo.webp" alt="Portrait of Mr Emmanuel S. Mduma">
-        <h1>Mr Emmanuel S. Mduma</h1>
-        <p class="role">MERLA Professional&nbsp; · &nbsp;Consultant</p>
-        <p class="role">Project Planning &amp; Management (PPM)</p>
-        <p class="organisation">RIFT RISE VENTURES</p>
-        <p class="intro">Connecting strategy, evidence and results through monitoring, evaluation, research, learning, accountability and project management.</p>
-      </header>
-
-      <section class="content">
-        <a class="primary" href="./emmanuel-mduma.vcf">
-        <span aria-hidden="true">＋</span> SAVE MY CONTACT
-        </a>
-        <p class="note">Opens or downloads a contact file that you can save to your phone.</p>
-
-        <h2 class="section-title">Get in touch</h2>
-        <div class="actions">
-          <a class="action" href="tel:+255655772039"><span class="symbol">☎</span> Call me</a>
-          <a class="action" href="mailto:emmanuel.mduma94@gmail.com"><span class="symbol">✉</span> Email</a>
-          <a class="action" href="https://www.linkedin.com/in/emmanuel-mduma-a3591222a/" target="_blank" rel="noopener"><span class="symbol">in</span> LinkedIn</a>
-          <a class="action" href="https://wa.me/255655772039" target="_blank" rel="noopener"><span class="symbol">◉</span> WhatsApp*</a>
-        </div>
-        <p class="note">*WhatsApp is provisionally linked to the phone number supplied. Please confirm it is also your WhatsApp number.</p>
-
-        <h2 class="section-title">Professional areas</h2>
-        <div class="service-list">
-          <div class="service">Monitoring, Evaluation, Research, Learning &amp; Adaptability (MERLA)</div>
-          <div class="service">Project planning, coordination &amp; management</div>
-          <div class="service">Results measurement, data quality &amp; reporting</div>
-          <div class="service">Learning, evidence use &amp; programme improvement</div>
-        </div>
-        <p class="note">These are initial profile areas based on your stated professional title. We can refine them into your confirmed consultancy services.</p>
-
-        <div class="qr-area" id="share">
-          <strong>Share my digital card</strong>
-          <img id="qr" alt="QR code for this digital business card" src="">
-          <p>Scan to open this profile.</p>
-          <p id="qr-help">The QR code will use this page's live web address once hosted.</p>
-        </div>
-      </section>
-      <footer>CONNECT · COLLABORATE · CREATE</footer>
-    </article>
-    <p class="small-link" style="text-align:center">Digital profile for Mr Emmanuel S. Mduma</p>
+  <header class="topbar"><nav class="nav wrap" aria-label="Main navigation">
+    <a class="brand" href="#home">EMMANUEL <span>MDUMA</span></a>
+    <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="navLinks">Menu</button>
+    <div class="links" id="navLinks">
+      <a href="#about">About</a><a href="#services">Services</a><a href="#tools">Tools</a><a href="#projects">Projects</a><a href="#experience">Experience</a><a href="#contact">Contact</a>
+    </div>
+  </nav></header>
+  <main>
+    <section class="hero" id="home"><div class="wrap hero-grid">
+      <div><div class="eyebrow">MERLA Professional | Consultant | PPM</div><h1>Emmanuel S. Mduma</h1><p class="role">Project Planning &amp; Management professional</p><p class="org">RIFT RISE VENTURES</p>
+        <p class="intro">Guiding strategy. Measuring success. Creating solutions. Connecting strategy, evidence and results through monitoring, evaluation, research, learning, accountability and project management.</p>
+        <div class="buttons"><a class="btn gold" href="#contact">Get in touch</a><a class="btn ghost" href="./emmanuel-mduma.vcf">Save my contact</a></div>
+      </div>
+      <img class="portrait" src="profile-photo.webp" alt="Portrait of Emmanuel S. Mduma" onerror="this.style.display='none'">
+    </div></section>
+    <section class="section" id="about"><div class="wrap"><div class="section-head"><div class="kicker">01 / About me</div><h2>Turning plans into measurable progress</h2><p class="lead">A professional profile focused on project planning and management and MERLA: monitoring, evaluation, research, learning and accountability.</p></div>
+      <div class="about-grid"><article class="card"><h3>Professional profile</h3><p>I work at the intersection of strategy, evidence and delivery—supporting thoughtful planning, clear measurement and learning that helps programmes improve. This portfolio introduces my professional focus and provides a place to share confirmed experience, projects and services.</p><div class="tags"><span class="tag">MERLA</span><span class="tag">Project planning</span><span class="tag">Results measurement</span><span class="tag">Learning &amp; evidence</span></div></article><aside class="quote"><p>“Guiding strategy. Measuring success. Creating solutions.”</p><small>— Emmanuel S. Mduma</small></aside></div>
+    </div></section>
+    <section class="section alt" id="services"><div class="wrap"><div class="section-head"><div class="kicker">02 / Professional services</div><h2>Areas of focus</h2><p class="lead">Initial service areas based on the professional information provided. Replace or refine these to match your confirmed offerings.</p></div>
+      <div class="grid"><article class="card"><div class="icon">01</div><h3>Monitoring, evaluation &amp; learning</h3><p>Support for results frameworks, monitoring approaches, evaluation planning and practical learning.</p></article><article class="card"><div class="icon">02</div><h3>Project planning &amp; management</h3><p>Planning, coordination and management support to help teams organise delivery and track progress.</p></article><article class="card"><div class="icon">03</div><h3>Research, data quality &amp; reporting</h3><p>Evidence-focused research and reporting, with attention to useful, credible data and clear findings.</p></article><article class="card"><div class="icon">04</div><h3>Accountability &amp; programme improvement</h3><p>Approaches that bring learning and accountability into programme decisions and improvement.</p></article></div>
+    </div></section>
+    <section class="section" id="tools"><div class="wrap"><div class="section-head"><div class="kicker">03 / Products &amp; digital tools</div><h2>Resources and tools</h2><p class="lead">A home for practical resources, templates and digital products. Add a short description and link for each item you publish.</p></div>
+      <div class="grid"><article class="card"><div class="icon">↗</div><h3>Planning &amp; monitoring resources</h3><p>Add a resource description, who it is for and what problem it helps solve.</p><p class="edit-note">Replace this sample card with a real resource or remove it.</p></article><article class="card"><div class="icon">▦</div><h3>Digital tools &amp; templates</h3><p>Feature your downloadable tools, guides, templates or other digital products here.</p><p class="edit-note">Add a direct link when your resource is published.</p></article></div>
+    </div></section>
+    <section class="section alt" id="projects"><div class="wrap"><div class="section-head"><div class="kicker">04 / Portfolio projects</div><h2>Selected work</h2><p class="lead">Showcase completed work with accurate details. Avoid including confidential client or project information.</p></div>
+      <div class="grid"><article class="card project"><div><span class="label">Project example 01</span><h3>Project title goes here</h3><p>Briefly describe the challenge, your role, the approach and the result. Add only verified outcomes.</p></div><p class="edit-note">Replace with a real project and date, or remove this card.</p></article><article class="card project"><div><span class="label">Project example 02</span><h3>Project title goes here</h3><p>Summarise the work and its impact in a few clear sentences. Include your contribution.</p></div><p class="edit-note">Replace with a real project and date, or remove this card.</p></article></div>
+    </div></section>
+    <section class="section" id="experience"><div class="wrap"><div class="section-head"><div class="kicker">05 / Experience &amp; expertise</div><h2>Professional experience</h2><p class="lead">Add confirmed roles, organisations, dates, qualifications and relevant achievements to build out this section.</p></div>
+      <div class="about-grid"><article class="card"><div class="timeline"><div class="timeline-item"><h3>Professional experience</h3><p>Add your role, organisation, dates and a short summary of responsibilities or results.</p></div><div class="timeline-item"><h3>Education &amp; qualifications</h3><p>Add your qualifications, institutions and completion dates.</p></div><div class="timeline-item"><h3>Skills &amp; expertise</h3><p>List your confirmed technical skills, methods, tools, languages or certifications.</p></div></div></article><aside class="card"><h3>Expertise</h3><div class="tags"><span class="tag">Monitoring &amp; evaluation</span><span class="tag">Research</span><span class="tag">Learning</span><span class="tag">Project management</span><span class="tag">Results measurement</span><span class="tag">Reporting</span></div><p class="edit-note">Edit this list to reflect your confirmed expertise.</p></aside></div>
+    </div></section>
+    <section class="section alt" id="contact"><div class="wrap"><div class="contact-box"><div><div class="kicker">06 / Contact &amp; save my contact</div><h2>Let’s connect</h2><p>For professional enquiries, reach me through the contact links below.</p></div><div class="contact-links"><a href="tel:+255655772039">Call</a><a href="mailto:emmanuel.mduma94@gmail.com">Email</a><a href="https://www.linkedin.com/in/emmanuel-mduma-a3591222a/" target="_blank" rel="noopener noreferrer">LinkedIn</a><a href="https://wa.me/255655772039" target="_blank" rel="noopener noreferrer">WhatsApp*</a><a href="./emmanuel-mduma.vcf">Save contact</a></div></div><p class="edit-note">*Confirm that the supplied phone number is also your WhatsApp number. Update the contact links and add emmanuel-mduma.vcf and profile-photo.webp to the repository, or remove those references.</p>
+    </div></section>
   </main>
+  <footer><div class="wrap"><strong>EMMANUEL S. MDUMA</strong> · CONNECT · COLLABORATE · CREATE</div></footer>
   <script>
-    // QR is generated from the current page URL, so it works after deployment.
-    const pageUrl = window.location.href.split('#')[0];
-    const qr = document.getElementById('qr');
-    if (pageUrl.startsWith('http://') || pageUrl.startsWith('https://')) {
-      qr.src = 'https://api.qrserver.com/v1/create-qr-code/?size=300x300&data=' + encodeURIComponent(pageUrl);
-    } else {
-      qr.alt = 'QR code will appear after this page is published online.';
-      document.getElementById('qr-help').textContent = 'Publish this page online first; the QR code will then point to its public address.';
-    }
+    const menuBtn=document.getElementById('menuBtn');
+    const navLinks=document.getElementById('navLinks');
+    menuBtn.addEventListener('click',()=>{const open=navLinks.classList.toggle('open');menuBtn.setAttribute('aria-expanded',String(open));});
+    navLinks.addEventListener('click',event=>{if(event.target.closest('a')){navLinks.classList.remove('open');menuBtn.setAttribute('aria-expanded','false');}});
   </script>
 </body>
 </html>
