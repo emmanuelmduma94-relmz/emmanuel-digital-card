@@ -67,6 +67,26 @@
     const navLinks=document.getElementById('navLinks');
     menuBtn.addEventListener('click',()=>{const open=navLinks.classList.toggle('open');menuBtn.setAttribute('aria-expanded',String(open));});
     navLinks.addEventListener('click',event=>{if(event.target.closest('a')){navLinks.classList.remove('open');menuBtn.setAttribute('aria-expanded','false');}});
+
+    // Load content published by the dashboard Worker.
+    fetch('./brand-data.json?'+Date.now()).then(r=>r.ok?r.json():null).then(data=>{
+      if(!data)return;
+      const values=id=>Array.isArray(data[id])?data[id]:[];
+      const set=(el,value)=>{if(el&&value)el.textContent=value};
+      const profile=values('profile');
+      set(document.querySelector('.hero h1'),profile[0]);set(document.querySelector('.eyebrow'),profile[1]);set(document.querySelector('.org'),profile[2]);set(document.querySelector('.intro'),profile[3]);
+      const photo=values('photo')[0];if(photo)document.querySelector('.portrait').src=photo;
+      const contact=values('contact');
+      if(contact[0])document.querySelector('a[href^="tel:"]').href='tel:'+contact[0];
+      if(contact[1])document.querySelector('a[href^="mailto:"]').href='mailto:'+contact[1];
+      if(contact[2])document.querySelector('a[href*="linkedin.com"]').href=contact[2];
+      if(contact[3])document.querySelector('a[href*="wa.me"]').href='https://wa.me/'+contact[3].replace(/\\D/g,'');
+      if(contact[4])document.querySelectorAll('a[href$=".vcf"]').forEach(a=>a.href='./'+contact[4]);
+      const services=values('services')[0];if(services){const list=services.split(/\\r?\\n/).filter(Boolean);const cards=document.querySelectorAll('#services .card');list.slice(0,cards.length).forEach((line,i)=>{const parts=line.split('|');set(cards[i].querySelector('h3'),parts[0].trim());set(cards[i].querySelector('p'),(parts[1]||'').trim())})}
+      const fillCards=(id,sectionId)=>{const raw=values(id)[0];if(!raw)return;const entries=raw.split(/\\r?\\n/).filter(Boolean);const grid=document.querySelector('#'+sectionId+' .grid');if(!grid)return;grid.replaceChildren();entries.forEach((line,i)=>{const [title,summary,link]=line.split('|').map(x=>x.trim());const card=document.createElement('article');card.className='card'+(sectionId==='projects'?' project':'');const h=document.createElement('h3');h.textContent=title||'Untitled';const p=document.createElement('p');p.textContent=summary||'';card.append(h,p);if(link&&/^https?:\\/\\//i.test(link)){const a=document.createElement('a');a.href=link;a.textContent='View';a.target='_blank';a.rel='noopener noreferrer';card.append(a)}grid.append(card)})};
+      fillCards('portfolio','projects');fillCards('tools','tools');
+      const experience=values('experience')[0];if(experience){const p=document.querySelector('#experience .timeline-item p');if(p)p.textContent=experience}
+    }).catch(()=>{});
   </script>
 </body>
 </html>
